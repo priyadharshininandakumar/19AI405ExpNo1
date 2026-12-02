@@ -95,7 +95,8 @@ if __name__ == "__main__":
 ```
 **OUTPUT**
 
-<img width="802" height="91" alt="image" src="https://github.com/user-attachments/assets/3d999d63-ddcb-4ebb-817b-97eee99a66af" />
+<img width="906" height="563" alt="image" src="https://github.com/user-attachments/assets/5c112f84-3f36-4ee8-87bf-0ce9b03b84d1" />
+
 
 **RESULT**
 Thus the developing AI agent with PEAS Description was implemented using python programming.
