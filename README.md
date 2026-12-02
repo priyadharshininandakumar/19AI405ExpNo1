@@ -92,7 +92,10 @@ agent.print_status()
 agent.perform_action("nothing")
 agent.print_status()
 ```
-**RESULT**
+**OUTPUT**
 
 <img width="716" height="147" alt="image" src="https://github.com/user-attachments/assets/093d992c-06bd-4116-9178-a072418e6555" />
 
+
+**RESULT**
+Thus the developing AI agent with PEAS Description was implemented using python programming.
